@@ -87,7 +87,9 @@ export default function HowItWorksPage() {
         <div className="page-width">
           <h2 id="product-final-heading">A better way to see your progress.</h2>
           <p>See your journey clearly, understand your comparisons, and make the experience your own.</p>
-          <Image className="product-download-badge" src={`${ONCURVE_BASE_PATH}/app-store-badge.svg`} alt="Download on the App Store" width={119.66407} height={40} unoptimized />
+          <a className="product-download-badge" href="https://apps.apple.com/us/app/oncurve/id6819850007" aria-label="Download ONCurve on the App Store">
+            <Image src={`${ONCURVE_BASE_PATH}/app-store-badge.svg`} alt="Download on the App Store" width={119.66407} height={40} unoptimized />
+          </a>
         </div>
       </section>
     </main>
